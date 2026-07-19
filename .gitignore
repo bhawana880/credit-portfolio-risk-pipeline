@@ -1,0 +1,9 @@
+bigquery-key.json
+accepted_2007_to_2018Q4.csv
+loans_2012_2017.csv
+loans_2015_2018.csv.gz
+chunks/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
