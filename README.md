@@ -51,6 +51,8 @@ BigQuery: lending_club_raw.vintage_curve        [vintage curve view]
 
 **Design principle:** the raw table is never modified directly. All cleaning and business logic lives in SQL views, so it's centralized, auditable, and reproducible — anyone can trace exactly how a raw field became a final metric.
 
+**Full SQL:** every query described below — the cleaning view, the vintage curve view (including the bug fix), and all metric calculations — is available in [`queries.sql`](./queries.sql), organized by section in the order they were built.
+
 ---
 
 ## 4. Transformation Logic (`loans_cleaned` view)
@@ -68,6 +70,9 @@ BigQuery: lending_club_raw.vintage_curve        [vintage curve view]
 ---
 
 ## 5. Metric Definitions
+
+*(SQL implementations for every metric below are in [`queries.sql`](./queries.sql), Sections 3-5.)*
+
 
 ### Default Rate
 **Definition:** % of matured loans (Fully Paid + Charged Off/Default) that ended in default.
